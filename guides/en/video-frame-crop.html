@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frame crop guide – Video settings</title>
+  <link rel="stylesheet" href="../guide-page.css?v=1">
+  <link rel="stylesheet" href="../lang-switch.css?v=1">
+</head>
+<body>
+  <header class="page-header">
+    <div class="wrap">
+      <a href="https://centricapp.co.il/" target="_blank" rel="noopener">
+        <img src="https://www.centricapp.co.il/logos/logo.svg" alt="CentricApp" class="guide-logo" width="180" height="40">
+      </a>
+      <h1>Frame crop</h1>
+      <p class="lead">How to mark a region on the player and create a new video that shows only that region, scaled to full frame.</p>
+      <a class="back-link" href="./">← Back to guides list</a>
+      <div class="lang-switch-wrap">
+        <span class="lang-switch-label">Language</span>
+        <nav class="lang-switch" aria-label="Language">
+          <a href="../video-frame-crop" hreflang="he">עברית</a>
+          <a href="video-frame-crop" hreflang="en" aria-current="page">English</a>
+          <a href="../es/video-frame-crop" hreflang="es">Español</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="guide-content">
+      <nav class="topic-nav" aria-label="Topics">
+        <a href="#section-1">What is a frame crop?</a>
+        <a href="#section-2">When is the button available?</a>
+        <a href="#section-3">Mark the region</a>
+        <a href="#section-4">Create the video</a>
+        <a href="#section-5">Difference from a time trim</a>
+      </nav>
+
+      <section id="section-1">
+        <h2>What is a frame crop?</h2>
+        <p>A frame crop cuts the <strong>picture</strong>, not the timeline. You draw a rectangle on the player, and the system creates a new video where only that region is visible — enlarged to fill the frame, for the full duration.</p>
+        <p>The original video stays unchanged. Use it to focus on a board, a slide, or a speaker without shortening the recording.</p>
+      </section>
+
+      <section id="section-2">
+        <h2>When is the button available?</h2>
+        <ul>
+          <li>The video status is <strong>ready</strong>.</li>
+          <li>The media is local — not a YouTube video.</li>
+          <li>No other crop or trim job is already running on this video.</li>
+          <li>You can edit the video (owner, admin, or content manager).</li>
+        </ul>
+        <p>The control is the <strong>crop</strong> icon above the player on the <strong>video settings</strong> screen.</p>
+      </section>
+
+      <section id="section-3">
+        <h2>Mark the region</h2>
+        <ol>
+          <li>Click the crop button above the player. A rectangle appears on the picture.</li>
+          <li>Drag the rectangle into place, or drag the edge handles to resize it.</li>
+          <li>The rectangle keeps the video’s aspect ratio, so the result is not stretched.</li>
+        </ol>
+        <p>Under the player: <strong>Mark a region on the player, then create a new video from the crop.</strong></p>
+      </section>
+
+      <section id="section-4">
+        <h2>Create the video</h2>
+        <ol>
+          <li>Click <strong>Create a new video from the crop</strong>.</li>
+          <li>Processing runs in the background. A message shows that the new video is being created.</li>
+          <li>When processing finishes, the new video appears in the library and can be edited like any other video.</li>
+        </ol>
+        <p><strong>Exit crop mode</strong> closes the selection without creating a video.</p>
+        <div class="note">
+          <strong>Note:</strong> If no region is marked, the system asks you to mark one on the player before creating the video.
+        </div>
+      </section>
+
+      <section id="section-5">
+        <h2>Difference from a time trim</h2>
+        <table style="width:100%; border-collapse: collapse; font-size: 0.95rem;">
+          <thead>
+            <tr style="border-bottom: 1px solid var(--border); text-align: left;">
+              <th style="padding: 0.5rem;">Frame crop</th>
+              <th style="padding: 0.5rem;">Time trim</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--border);">
+              <td style="padding: 0.5rem;">Cuts a region of the picture and enlarges it</td>
+              <td style="padding: 0.5rem;">Removes time ranges from the video</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border);">
+              <td style="padding: 0.5rem;">Duration stays the same</td>
+              <td style="padding: 0.5rem;">Duration shortens by what you remove</td>
+            </tr>
+            <tr>
+              <td style="padding: 0.5rem;">Crop button above the player</td>
+              <td style="padding: 0.5rem;">Timeline editor below the player. Guide: <a href="video-trim">Trim video</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+    <footer class="guide-footer">
+      <p>© CentricApp LTD. 2026</p>
+      <p>Support: <a href="mailto:support@centricapp.co.il">support@centricapp.co.il</a> · <a href="https://centricapp.co.il/" target="_blank" rel="noopener">centricapp.co.il</a></p>
+    </footer>
+  </main>
+</body>
+</html>

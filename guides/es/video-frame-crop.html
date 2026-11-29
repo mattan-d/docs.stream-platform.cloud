@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía de recorte de encuadre – Configuración del vídeo</title>
+  <link rel="stylesheet" href="../guide-page.css?v=1">
+  <link rel="stylesheet" href="../lang-switch.css?v=1">
+</head>
+<body>
+  <header class="page-header">
+    <div class="wrap">
+      <a href="https://centricapp.co.il/" target="_blank" rel="noopener">
+        <img src="https://www.centricapp.co.il/logos/logo.svg" alt="CentricApp" class="guide-logo" width="180" height="40">
+      </a>
+      <h1>Recorte de encuadre</h1>
+      <p class="lead">Cómo marcar una zona en el reproductor y crear un vídeo nuevo que muestre solo esa zona, ampliada a pantalla completa.</p>
+      <a class="back-link" href="./">← Volver a la lista de guías</a>
+      <div class="lang-switch-wrap">
+        <span class="lang-switch-label">Idioma</span>
+        <nav class="lang-switch" aria-label="Idioma">
+          <a href="../video-frame-crop" hreflang="he">עברית</a>
+          <a href="../en/video-frame-crop" hreflang="en">English</a>
+          <a href="video-frame-crop" hreflang="es" aria-current="page">Español</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="guide-content">
+      <nav class="topic-nav" aria-label="Temas">
+        <a href="#section-1">Qué es el recorte de encuadre</a>
+        <a href="#section-2">Cuándo está disponible el botón</a>
+        <a href="#section-3">Marcar la zona</a>
+        <a href="#section-4">Crear el vídeo</a>
+        <a href="#section-5">Diferencia con el recorte de tiempo</a>
+      </nav>
+
+      <section id="section-1">
+        <h2>Qué es el recorte de encuadre</h2>
+        <p>El recorte de encuadre corta la <strong>imagen</strong>, no el tiempo. Se marca un rectángulo en el reproductor y el sistema crea un vídeo nuevo en el que solo se ve esa zona, ampliada a todo el fotograma durante toda la duración.</p>
+        <p>El vídeo original no cambia. Sirve para centrarse en una pizarra, una diapositiva o el ponente sin acortar la grabación.</p>
+      </section>
+
+      <section id="section-2">
+        <h2>Cuándo está disponible el botón</h2>
+        <ul>
+          <li>El vídeo está en estado <strong>listo</strong>.</li>
+          <li>El medio es local, no un vídeo de YouTube.</li>
+          <li>No hay otro trabajo de recorte en curso sobre el mismo vídeo.</li>
+          <li>Tiene permiso de edición (propietario, administrador o gestor de contenido).</li>
+        </ul>
+        <p>El control es el icono de <strong>recorte</strong> encima del reproductor, en <strong>configuración del vídeo</strong>.</p>
+      </section>
+
+      <section id="section-3">
+        <h2>Marcar la zona</h2>
+        <ol>
+          <li>Pulse el botón de recorte encima del reproductor. Aparece un rectángulo sobre la imagen.</li>
+          <li>Arrastre el rectángulo al lugar deseado, o arrastre los tiradores de los bordes para cambiar el tamaño.</li>
+          <li>El rectángulo conserva la proporción del vídeo para que el resultado no se deforme.</li>
+        </ol>
+        <p>Debajo del reproductor: <strong>Marque una zona en el reproductor y luego cree un vídeo nuevo con el recorte.</strong></p>
+      </section>
+
+      <section id="section-4">
+        <h2>Crear el vídeo</h2>
+        <ol>
+          <li>Pulse <strong>Crear un vídeo nuevo a partir del recorte</strong>.</li>
+          <li>El proceso se ejecuta en segundo plano. Aparece un aviso de que se está creando el vídeo nuevo.</li>
+          <li>Al terminar, el vídeo nuevo aparece en la lista y se puede editar como cualquier otro.</li>
+        </ol>
+        <p><strong>Salir del modo de recorte</strong> cierra la selección sin crear un vídeo.</p>
+        <div class="note">
+          <strong>Nota:</strong> Si no hay una zona marcada, el sistema pide marcarla en el reproductor antes de crear el vídeo.
+        </div>
+      </section>
+
+      <section id="section-5">
+        <h2>Diferencia con el recorte de tiempo</h2>
+        <table style="width:100%; border-collapse: collapse; font-size: 0.95rem;">
+          <thead>
+            <tr style="border-bottom: 1px solid var(--border); text-align: left;">
+              <th style="padding: 0.5rem;">Recorte de encuadre</th>
+              <th style="padding: 0.5rem;">Recorte de tiempo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--border);">
+              <td style="padding: 0.5rem;">Recorta una zona de la imagen y la amplía</td>
+              <td style="padding: 0.5rem;">Quita tramos de tiempo del vídeo</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border);">
+              <td style="padding: 0.5rem;">La duración no cambia</td>
+              <td style="padding: 0.5rem;">La duración se acorta según lo eliminado</td>
+            </tr>
+            <tr>
+              <td style="padding: 0.5rem;">Botón de recorte encima del reproductor</td>
+              <td style="padding: 0.5rem;">Editor de línea de tiempo debajo del reproductor. Guía: <a href="video-trim">Recortar vídeo</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+    <footer class="guide-footer">
+      <p>© CentricApp LTD. 2026</p>
+      <p>Soporte: <a href="mailto:support@centricapp.co.il">support@centricapp.co.il</a> · <a href="https://centricapp.co.il/" target="_blank" rel="noopener">centricapp.co.il</a></p>
+    </footer>
+  </main>
+</body>
+</html>
