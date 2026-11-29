@@ -184,3 +184,21 @@ node docs/screenshot.js "https://dev.video/welcome" docs/screenshot/record-creat
 | `record-create-menu.png` | Header **+ Create** menu including Personal recording |
 
 After running, refresh `guides/video-record.html` (and `en/` / `es/` versions).
+
+## Recording summary guide (guides/recording-summary.html)
+
+The recording needs topics, and a summary must already exist for the watch button and the summary page. Video ID: **1253**.
+
+```bash
+node docs/screenshot.js "https://dev.video/videos/edit/1253#section-ai" docs/screenshot/recording-summary-edit.png
+node docs/screenshot.js "https://dev.video/videos/summary/1253" docs/screenshot/recording-summary-page.png
+node docs/screenshot.js "https://dev.video/watch/1253" docs/screenshot/recording-summary-watch.png
+```
+
+| File | Content |
+|------|---------|
+| `recording-summary-edit.png` | Edit screen AI area with Recording summary |
+| `recording-summary-page.png` | Summary page: overview and one section per topic |
+| `recording-summary-watch.png` | Watch-page action bar with the Recording summary button |
+
+After running, refresh `guides/recording-summary.html` (and `en/` / `es/` versions).
